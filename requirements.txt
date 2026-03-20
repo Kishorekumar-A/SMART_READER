@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+nltk
+google-genai
+pydantic
+PyPDF2
